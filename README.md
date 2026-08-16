@@ -1,142 +1,185 @@
 
 
 
-👋 Hello, I'm Mourad Salah
-🚀 AI & Software Enthusiast | Web & App Developer | Open Source Explorer
-I'm passionate about building simple, useful, and practical digital
-solutions that solve real-world problems.
+👋 Hi there, I'm Mourad Salah
+<div align="center">
 
-I enjoy exploring Artificial Intelligence, modern web technologies,
-automation, open-source software, and application development, with a
-strong focus on creating projects that are easy to use and accessible.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:7f1d1d,100:dc2626&height=220&section=header&text=Mourad%20Salah&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Web%20%26%20App%20Development%20%7C%20Open%20Source&descAlignY=60&descSize=18" />
 
-🧠 About Me
-🤖 Exploring AI tools, AI-powered applications, and automation
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Developer coding at a computer" />
 
-💻 Building web applications and useful digital tools
+<br>
 
-🌐 Interested in Open Source & GitHub projects
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=DC2626&center=true&vCenter=true&width=700&lines=Building+simple+%26+useful+digital+solutions;Exploring+AI+%26+Open+Source;Web+%26+App+Development;Automation+%7C+Firebase+%7C+Supabase;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 
-📱 Interested in practical mobile and web applications
+</div>
 
-🗄️ Working with modern backend and database technologies
+🧑‍💻 About Me
+Hi! I'm Mourad Salah, an Algerian technology enthusiast focused on building practical digital solutions.
 
-🎨 Interested in clean, responsive, and user-friendly interfaces
+I enjoy turning ideas into simple, useful and easy-to-use applications, especially projects that combine Artificial Intelligence, web development, automation and open-source technologies.
 
-🇩🇿 Based in Algeria
+🇩🇿 From Algeria
 
-💡 My philosophy: Keep it simple. Make it useful. Build it
-better.
+🤖 Exploring Artificial Intelligence & Generative AI
 
-🛠️ Technologies & Tools
-💻 Development
+💻 Building Web & App projects
 
+🌐 Interested in Open Source & GitHub
 
+🔥 Working with Firebase
 
+⚡ Exploring Supabase & PostgreSQL
 
+🧩 Interested in automation and AI-powered tools
 
+🎨 I like clean, responsive and user-friendly interfaces
 
-☁️ Backend & Database
+💡 I believe great software should solve a real problem without unnecessary complexity
 
+"Keep it simple. Make it useful. Build it better."
 
+🚀 What I Do
+💡 Idea
+  ↓
+🧠 Plan
+  ↓
+🤖 AI-assisted Development
+  ↓
+💻 Build
+  ↓
+🧪 Test & Improve
+  ↓
+🚀 Deploy
+I particularly enjoy creating:
 
+Area	Projects
+🤖 AI	AI-powered tools, assistants & practical utilities
+🌐 Web	Responsive websites and web applications
+📱 Apps	Simple management and productivity applications
+🎓 Education	Educational tools and test generators
+💰 Finance	Expense and personal management tools
+⚽ Sports	Football club and sports management platforms
+🛒 E-commerce	Simple digital commerce solutions
+⚙️ Automation	Workflows and repetitive-task automation
+🛠️ Tech Stack
+💻 Languages & Frontend
+<p align="center"> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&perline=6" /> </p>
 
-🤖 AI & Automation
-Artificial Intelligence
+☁️ Backend, Database & Deployment
+<p align="center"> <img src="https://skillicons.dev/icons?i=firebase,supabase,postgres,vercel,github&perline=5" /> </p>
 
-AI-assisted development
+🤖 AI & Development Tools
+<p align="center"> <img src="https://skillicons.dev/icons?i=git,vscode,github&perline=3" /> </p>
 
-AI application integration
+AI / Developer ecosystem: ChatGPT • Gemini • DeepSeek • Google AI Studio • Ollama • LM Studio • AI-assisted coding • Automation
 
-Automation workflows
+🧰 Developer Toolkit
+const mourad = {
+  username: "zonedz100-dev",
+  location: "Algeria 🇩🇿",
 
-Generative AI
+  interests: [
+    "Artificial Intelligence",
+    "Web Development",
+    "App Development",
+    "Open Source",
+    "Automation",
+    "Useful Digital Products"
+  ],
 
-Local & cloud AI experimentation
+  stack: [
+    "HTML", "CSS", "JavaScript", "TypeScript", "React",
+    "Tailwind CSS", "Firebase", "Supabase", "PostgreSQL"
+  ],
 
-🔧 Tools
+  currentlyLearning: [
+    "AI-powered applications",
+    "Modern full-stack development",
+    "Automation",
+    "Open Source"
+  ],
 
+  philosophy: "Keep it simple. Make it useful. 🚀"
+};
+🔥 Featured Projects
+Here are some projects already visible on my GitHub profile:
 
+🚀 Project	💡 Description
+🧾 Fatourati DZ	React + TypeScript + Vite invoice and transaction document application
+🛒 Techno-Store	Technology store project
+⚽ JSB Medjez Amar	Football club digital platform
+👨‍💻 Profile Repository	My GitHub profile README
+📊 GitHub Statistics
+<div align="center">
 
+<a href="https://github.com/zonedz100-dev"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=zonedz100-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mourad's GitHub Stats" /> </a>
 
-🚀 What I'm Building
-I'm particularly interested in projects that combine:
+<a href="https://github.com/zonedz100-dev"> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zonedz100-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /> </a>
 
-AI + Web Development + Automation + Real-World Problems
+<br>
 
-Some areas I explore:
+<img src="https://streak-stats.demolab.com?user=zonedz100-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-📊 Management & productivity applications
+</div>
 
-💰 Personal finance and expense management
+📈 Contribution Graph
+<div align="center">
 
-🎓 Educational applications
 
-⚽ Sports and football club platforms
 
-🏥 Practical health-related digital tools
+</div>
 
-🛒 E-commerce solutions
+🐍 Contribution Snake
+<div align="center">
 
-🤖 AI-powered utilities
+<img src="https://raw.githubusercontent.com/zonedz100-dev/zonedz100-dev/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
 
-🔄 Business and workflow automation
+</div>
 
-🌍 Arabic / RTL-friendly applications
+🎯 2026 Goals
+🚀 Publish more useful open-source projects
 
-🌟 Featured Projects
-🚧 This section can be updated as projects are published.
+🤖 Build more AI-powered applications
 
-Project Description Technologies
+🌐 Improve full-stack development skills
 
-📊 Finance Tools Simple tools for Web / JavaScript
-managing personal
-expenses
+⚙️ Create useful automation tools
 
-🎓 Education Apps Practical educational Web / AI
-tools and generators
+🤝 Collaborate with open-source developers
 
-⚽ Football Platforms Digital solutions for React / Web
-football clubs
+🇩🇿 Build digital solutions useful for the Algerian community
 
-🤖 AI Tools Small AI-powered AI / Web
-utilities and
-experiments
+📚 Keep learning and experimenting
 
-🎯 My Goals
-🚀 Build more useful open-source projects
+💬 Developer Mindset
+╔══════════════════════════════════════════════╗
+║                                              ║
+║   Learn → Build → Test → Improve → Share     ║
+║                                              ║
+║              Never Stop Learning 🚀          ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+🤝 Let's Connect & Collaborate
+I'm interested in connecting with people who love:
 
-🤖 Integrate AI into practical applications
+AI • Open Source • Web Development • Automation • Technology • Innovation
 
-🌍 Create technology that is simple and accessible
+<div align="center">
 
-📚 Continuously improve my development skills
+<a href="https://github.com/zonedz100-dev"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-🤝 Collaborate with developers and open-source communities
+</div>
 
-🇩🇿 Create useful digital solutions for the Algerian and
-Arabic-speaking community
+<div align="center">
 
-📈 GitHub
+⭐ If you find something useful here, consider giving the repository a star!
+<img src="https://komarev.com/ghpvc/?username=zonedz100-dev&style=flat-square&color=dc2626&label=Profile+Views" alt="Profile views" />
 
+<br><br>
 
+Made with ❤️ & ☕ from Algeria 🇩🇿
 
+</div>
 
-🤝 Let's Connect
-I'm always interested in:
-
-💡 Interesting project ideas
-
-🤖 AI & automation
-
-💻 Open-source collaboration
-
-🌐 Web & application development
-
-🚀 Building useful products
-
-Feel free to explore my repositories, open an issue, or start a
-discussion.
-
-⭐ If you find one of my projects useful, consider giving it a star!
-Build • Learn • Share • Improve 🚀
+<!-- SETUP: This is the profile README for: https://github.com/zonedz100-dev The repository name must be exactly: zonedz100-dev The contribution snake requires a GitHub Action that generates: output/github-contribution-grid-snake.svg -->
